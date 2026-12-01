@@ -71,14 +71,29 @@ window.SITE = {
         linkLabel: "Open the live page"
       },
       {
+        title: "Gold Price Automation for HelloGdora",
+        category: ["Automation", "Data Engineering"],
+        year: "Nov 2026",
+        role: "Paid work · Solo developer",
+        summary: "A Google Sheet that reprices a gold shop's 4,000 variants from one daily rate",
+        description: "HelloGdora, a Malaysian gold jewellery shop, updated about 1,450 products by hand in EasyStore every day. I built a Google Sheet with Apps Script: staff type the day's gold rate, preview every new price (rate × grams + workmanship fee), approve it, and the script updates the store through the EasyStore API.",
+        results: ["Daily repricing that took hours is now: type the rate, check the preview, click Apply", "First full rollout made about 2,300 price changes; every run is logged and can be undone", "A 20% max-change limit blocks typos, and every price is read back and marked verified"],
+        tags: ["Google Apps Script", "JavaScript", "EasyStore API", "Google Sheets", "Node.js tests"],
+        color: "#a16207",
+        image: "",
+        imageAlt: "",
+        link: "",
+        linkLabel: ""
+      },
+      {
         title: "Damaged License Plate Classification",
         category: ["Machine Learning", "Computer Vision"],
         year: "2026 · In progress",
         role: "Final Year Project",
         summary: "Computer vision pipeline that spots damaged plates",
-        description: "A machine learning pipeline on 1,000 Kaggle license plate images (500 normal, 500 degraded with synthetic blur, blockage and noise). It combines HOG and LBP feature extraction to classify each plate as damaged or normal.",
-        results: ["Comparing SVM, Random Forest and KNN to find the best model", "Balanced dataset of 500 normal and 500 degraded images"],
-        tags: ["Computer Vision", "HOG + LBP", "SVM", "scikit-learn"],
+        description: "A Python pipeline on 381 Malaysian car plates from Mendeley. I made damaged versions with controlled blur and blockage, then compared HOG, LBP and both combined as features.",
+        results: ["Final model, LBP plus nine character-structure features, reached a test AUC of 0.959 on 76 held-out plates", "Chose Random Forest over SVM and KNN with grouped 5-fold cross-validation", "Feature selection kept no HOG features, so the HOG + LBP idea was not supported"],
+        tags: ["Computer Vision", "LBP", "Random Forest", "scikit-learn", "OpenCV"],
         color: "#4338ca",
         image: "assets/images/license-plate.svg",
         imageAlt: "A clear and a damaged license plate feeding into a feature extraction and classifier pipeline",
@@ -99,6 +114,21 @@ window.SITE = {
         imageAlt: "Bar chart comparing keyword, embedding and hybrid search accuracy",
         link: "https://malaysia-economic-ai-assistant.streamlit.app/",
         linkLabel: "Try the assistant"
+      },
+      {
+        title: "Jom Intern!",
+        category: ["NLP", "Automation"],
+        year: "2026",
+        role: "Personal project",
+        summary: "Turns a student's resume into a checked resume and cover letter for each internship",
+        description: "A Streamlit app for a pilot of up to 10 students. Gemini reads a student's resume into editable sections, then rewords only their own profile into a resume and cover letter for each internship, saved as Word and one-page PDF.",
+        results: ["A second Gemini pass flags any sentence it can't trace to the student's profile", "A rule-based checker catches other companies' names, numbers not in the profile and dates outside the student's window", "Files are stored privately per student in Supabase, with a tracker that downloads to Excel"],
+        tags: ["Gemini", "Streamlit", "Supabase", "Python"],
+        color: "#15803d",
+        image: "",
+        imageAlt: "",
+        link: "https://jom-intern.streamlit.app/",
+        linkLabel: "Open the app"
       },
       {
         title: "Malay Tweet Sentiment with BERT",
@@ -311,6 +341,14 @@ window.SITE = {
         url: "",
         summary: "First Class student. Machine learning, statistics, data mining and database systems. Expected graduation August 2027.",
         tags: ["Big Data Analytics", "Machine Learning", "Statistics"]
+      },
+      {
+        dates: "Nov 2026",
+        role: "Solo Developer, Gold Price Automation",
+        company: "HelloGdora",
+        url: "https://hellogdora.com",
+        summary: "Built a Google Sheet and Apps Script tool that reprices the shop's 4,000 EasyStore variants from the day's gold rate, with preview, safety checks and undo. The first rollout made about 2,300 price changes. Wrote setup and daily-use guides for staff.",
+        tags: ["Automation", "Apps Script", "EasyStore API"]
       },
       {
         dates: "Jan 2025 — Now",
