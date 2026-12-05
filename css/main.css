@@ -422,6 +422,7 @@ button:hover .has-video::after { transform: translate(-50%, -50%) scale(1.1); ba
 .results li { padding-left: 22px; position: relative; }
 .results li::before { content: "→"; position: absolute; left: 0; color: var(--accent); }
 .dialog-body .btn { margin-top: 28px; }
+.link-note { margin: 12px 0 0; color: var(--muted); font-size: .85rem; }
 
 /* Scroll reveal (off for people who prefer reduced motion) */
 @media (prefers-reduced-motion: no-preference) {

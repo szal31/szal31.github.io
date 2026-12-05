@@ -335,6 +335,7 @@
         ${p.results && p.results.length ? `<ul class="results">${p.results.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}
         ${tags(p.tags)}
         ${p.link ? `<a class="btn btn-primary" href="${esc(p.link)}"${external(p.link)}>${esc(p.linkLabel || 'View project')} ↗</a>` : ''}
+        ${/\.streamlit\.app/.test(p.link || '') ? `<p class="link-note">Free-hosted app: if it says it's asleep, click "Yes, get this app back up" and give it about 30 seconds.</p>` : ''}
       </div>
       ${n > 1 ? `<div class="dialog-nav">
         <button class="step" type="button" data-step="-1">${icons.left}<span><small>Previous</small>${esc(prev.title)}</span></button>

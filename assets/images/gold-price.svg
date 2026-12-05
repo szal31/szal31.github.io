@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ca8a04"/><stop offset="1" stop-color="#422006"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset=".5" stop-color="#f59e0b"/><stop offset="1" stop-color="#b45309"/></linearGradient>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#bg)"/>
+  <!-- sheet -->
+  <rect x="160" y="190" width="900" height="820" rx="24" fill="#fff"/>
+  <rect x="160" y="190" width="900" height="80" rx="24" fill="#166534"/><rect x="160" y="246" width="900" height="24" fill="#166534"/>
+  <text x="200" y="244" fill="#fff" font-size="30" font-weight="600">Daily gold rate</text>
+  <rect x="200" y="300" width="400" height="80" rx="12" fill="#fef9c3" stroke="#ca8a04" stroke-width="3"/>
+  <text x="222" y="352" fill="#713f12" font-size="30" font-weight="700">Rate: RM 548.00 / g</text>
+  <g font-size="22" fill="#475569"><text x="200" y="430">Product</text><text x="560" y="430">Old</text><text x="720" y="430">New</text><text x="880" y="430">Check</text></g>
+  <line x1="200" y1="448" x2="1020" y2="448" stroke="#e2e8f0" stroke-width="3"/>
+  <g font-size="24" fill="#0f172a">
+    <text x="200" y="500">Bangle 999 · 5g</text><text x="560" y="500" fill="#94a3b8">2,640</text><text x="720" y="500" font-weight="600">2,790</text><circle cx="900" cy="492" r="14" fill="#22c55e"/>
+    <text x="200" y="570">Ring 916 · 3g</text><text x="560" y="570" fill="#94a3b8">1,520</text><text x="720" y="570" font-weight="600">1,605</text><circle cx="900" cy="562" r="14" fill="#22c55e"/>
+    <text x="200" y="640">Chain 916 · 8g</text><text x="560" y="640" fill="#94a3b8">4,010</text><text x="720" y="640" font-weight="600">4,240</text><circle cx="900" cy="632" r="14" fill="#22c55e"/>
+    <text x="200" y="710">Pendant 999 · 2g</text><text x="560" y="710" fill="#94a3b8">1,090</text><text x="720" y="710" font-weight="600">1,150</text><circle cx="900" cy="702" r="14" fill="#22c55e"/>
+  </g>
+  <rect x="200" y="800" width="230" height="74" rx="37" fill="#166534"/><text x="315" y="848" fill="#fff" font-size="26" font-weight="600" text-anchor="middle">Preview</text>
+  <rect x="456" y="800" width="230" height="74" rx="37" fill="#ca8a04"/><text x="571" y="848" fill="#fff" font-size="26" font-weight="600" text-anchor="middle">Apply</text>
+  <text x="720" y="846" fill="#64748b" font-size="22">Logged · undo anytime</text>
+  <!-- gold bars -->
+  <g transform="translate(1130 560)">
+    <path d="M40 180 L120 60 H340 L420 180 Z" fill="url(#gold)" stroke="#78350f" stroke-width="4"/>
+    <path d="M100 60 L170 -40 H330 L380 60 Z" fill="url(#gold)" stroke="#78350f" stroke-width="4"/>
+    <text x="230" y="140" fill="#78350f" font-size="34" font-weight="800" text-anchor="middle">999.9</text>
+  </g>
+  <rect x="1150" y="330" width="290" height="110" rx="20" fill="#fff" opacity=".95"/>
+  <text x="1295" y="378" fill="#166534" font-size="26" font-weight="700" text-anchor="middle">EasyStore API</text>
+  <text x="1295" y="414" fill="#64748b" font-size="20" text-anchor="middle">4,000 variants</text>
+</svg>

@@ -35,7 +35,7 @@ window.SITE = {
 
   // Order of sections on the page. Delete one to hide it.
   // "experience" is hidden; add it back to show the Journey timeline.
-  sections: ["hero", "work", "about", "achievements", "leadership", "skills", "contact"],
+  sections: ["hero", "work", "about", "experience", "achievements", "leadership", "skills", "contact"],
 
   hero: {
     headline: ["Turning raw *data*", "into clear decisions."],
@@ -80,8 +80,8 @@ window.SITE = {
         results: ["Daily repricing that took hours is now: type the rate, check the preview, click Apply", "First full rollout made about 2,300 price changes; every run is logged and can be undone", "A 20% max-change limit blocks typos, and every price is read back and marked verified"],
         tags: ["Google Apps Script", "JavaScript", "EasyStore API", "Google Sheets", "Node.js tests"],
         color: "#a16207",
-        image: "",
-        imageAlt: "",
+        image: "assets/images/gold-price.svg",
+        imageAlt: "Spreadsheet previewing new gold jewellery prices from the day's gold rate, beside gold bars",
         link: "",
         linkLabel: ""
       },
@@ -125,10 +125,25 @@ window.SITE = {
         results: ["A second Gemini pass flags any sentence it can't trace to the student's profile", "A rule-based checker catches other companies' names, numbers not in the profile and dates outside the student's window", "Files are stored privately per student in Supabase, with a tracker that downloads to Excel"],
         tags: ["Gemini", "Streamlit", "Supabase", "Python"],
         color: "#15803d",
-        image: "",
-        imageAlt: "",
+        image: "assets/images/jom-intern.jpg",
+        imageAlt: "Jom Intern! home page with the three steps and the log-in form",
         link: "https://jom-intern.streamlit.app/",
         linkLabel: "Open the app"
+      },
+      {
+        title: "MyJobPulse",
+        category: ["Forecasting", "Analytics"],
+        year: "Nov 2026",
+        role: "Datathon team project · MDIT 2026",
+        summary: "Early warning for Malaysia's youth job quality, forecast to 2030",
+        description: "A dashboard for the MDIT 2026 Datathon that forecasts youth unemployment and skill-related underemployment to 2030 under four scenarios, puts a ringgit figure on the wage penalty, flags states at risk and compares Parliament's attention in Hansard with the data. Built on official DOSM statistics.",
+        results: ["SARIMAX scenario forecasts with 80% ranges calibrated from rolling backtests, with an honest note that no model beat a naive forecast", "Wage penalty of underemployment sized at about RM12bn a year in 2027 (range RM6–21bn)", "Parliament Watch: the Hansard attention gap and a register of 10 government commitments"],
+        tags: ["SARIMAX", "LightGBM", "SHAP", "Streamlit", "Plotly"],
+        color: "#1e40af",
+        image: "assets/images/myjobpulse.jpg",
+        imageAlt: "Youth unemployment forecast to 2030 with an 80% range band",
+        link: "https://myjobpulse.streamlit.app/",
+        linkLabel: "Open the dashboard"
       },
       {
         title: "Malay Tweet Sentiment with BERT",
@@ -290,11 +305,11 @@ window.SITE = {
     paragraphs: [
       "I'm a Mathematics student at UiTM Shah Alam, specialising in Big Data Analytics, and I want to use machine learning to solve real business problems.",
       "My work so far covers data pipelines, RAG, sentiment analysis, computer vision, forecasting and customer segmentation. I like the whole journey: collecting and cleaning messy data, testing models properly with cross-validation, and explaining the result in plain language.",
-      "Outside the classroom I tutor Mathematics and Additional Mathematics, led sports events for a college of 1,000 students, and captain a PUBG Mobile esports team that has represented Perak and UiTM nationally. I speak English, Malay and Indonesian, and I'm learning French."
+      "Outside the classroom I tutored Mathematics and Additional Mathematics, led sports events for a college of 1,000 students, and captain a PUBG Mobile esports team that has represented Perak and UiTM nationally. I speak English, Malay and Indonesian, and I'm learning French."
     ],
     stats: [
       { value: "First", label: "Class student" },
-      { value: "12", label: "ML & analytics projects" },
+      { value: "15", label: "Data & ML projects" },
       { value: "11/12", label: "Tutoring students improved" }
     ]
   },
@@ -351,7 +366,7 @@ window.SITE = {
         tags: ["Automation", "Apps Script", "EasyStore API"]
       },
       {
-        dates: "Jan 2025 — Now",
+        dates: "Jan 2025 — Oct 2026",
         role: "Private Mathematics Tutor",
         company: "Self-employed",
         url: "",
