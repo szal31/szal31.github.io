@@ -334,7 +334,11 @@
         <p>${esc(p.description || p.summary)}</p>
         ${p.results && p.results.length ? `<ul class="results">${p.results.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}
         ${tags(p.tags)}
-        ${p.link ? `<a class="btn btn-primary" href="${esc(p.link)}"${external(p.link)}>${esc(p.linkLabel || 'View project')} ↗</a>` : ''}
+        ${(p.gallery || []).map((g) => `<figure class="shot"><a href="${esc(g.image)}" target="_blank" rel="noopener"><img src="${esc(g.image)}" alt="${esc(g.caption)}" loading="lazy"></a><figcaption>${esc(g.caption)}</figcaption></figure>`).join('')}
+        ${p.link || p.moreLinks ? `<div class="actions">
+          ${p.link ? `<a class="btn btn-primary" href="${esc(p.link)}"${external(p.link)}>${esc(p.linkLabel || 'View project')} ↗</a>` : ''}
+          ${(p.moreLinks || []).map((l) => `<a class="btn btn-ghost" href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join('')}
+        </div>` : ''}
         ${/\.streamlit\.app/.test(p.link || '') ? `<p class="link-note">Free-hosted app: if it says it's asleep, click "Yes, get this app back up" and give it about 30 seconds.</p>` : ''}
       </div>
       ${n > 1 ? `<div class="dialog-nav">

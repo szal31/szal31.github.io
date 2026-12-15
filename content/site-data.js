@@ -133,17 +133,32 @@ window.SITE = {
       {
         title: "MyJobPulse",
         category: ["Forecasting", "Analytics"],
-        year: "Nov 2026",
-        role: "Datathon team project · MDIT 2026",
-        summary: "Early warning for Malaysia's youth job quality, forecast to 2030",
-        description: "A dashboard for the MDIT 2026 Datathon that forecasts youth unemployment and skill-related underemployment to 2030 under four scenarios, puts a ringgit figure on the wage penalty, flags states at risk and compares Parliament's attention in Hansard with the data. Built on official DOSM statistics.",
-        results: ["SARIMAX scenario forecasts with 80% ranges calibrated from rolling backtests, with an honest note that no model beat a naive forecast", "Wage penalty of underemployment sized at about RM12bn a year in 2027 (range RM6–21bn)", "Parliament Watch: the Hansard attention gap and a register of 10 government commitments"],
-        tags: ["SARIMAX", "LightGBM", "SHAP", "Streamlit", "Plotly"],
+        year: "Nov – Dec 2026",
+        role: "Team leader · MDIT 2026 datathon, First Runner-Up",
+        summary: "Award-winning early warning for Malaysia's youth job quality, forecast to 2030",
+        description: "Malaysia's unemployment rate is 2.9%, yet 35% of workers with a diploma or degree are in jobs below their skill level. MyJobPulse is a live dashboard that forecasts this to 2030, shows which states need help and what kind, and checks whether Parliament is paying attention. I led the team of four, worked on every part from data and models to dashboard and report, and co-presented the final.",
+        results: [
+          "First Runner-Up (RM2,500) and Most Voted Pitcher at the MDIT 2026 datathon",
+          "Underemployment forecast at 34.6% in 2030 (80% range 31.8–37.3%), off track for the government's 30% target",
+          "676 parliamentary sittings turned into data: no detectable link between youth unemployment and how often MPs raise youth jobs",
+          "Workers lose an estimated RM12 billion a year in pay (range RM6–21 billion)",
+          "Tested every forecast on past data and reported openly that a simple forecast beat our models; 98 automated tests on the code"
+        ],
+        tags: ["Python", "SARIMAX", "LightGBM", "SHAP", "Streamlit", "pytest"],
         color: "#1e40af",
         image: "assets/images/myjobpulse.jpg",
         imageAlt: "Youth unemployment forecast to 2030 with an 80% range band",
+        gallery: [   // extra pictures in the popup, each with a caption
+          { image: "assets/images/myjobpulse-off-track.png", caption: "The government's 2030 target tested against our forecast." },
+          { image: "assets/images/myjobpulse-state-risk.png", caption: "State risk: colour compares each state with the country, the ring compares it with its own past." },
+          { image: "assets/images/myjobpulse-parliament.png", caption: "Parliament Watch: how often youth jobs are mentioned, against youth unemployment." }
+        ],
         link: "https://myjobpulse.streamlit.app/",
-        linkLabel: "Open the dashboard"
+        linkLabel: "Open the dashboard",
+        moreLinks: [
+          { label: "Read the case study (PDF)", href: "assets/docs/myjobpulse-case-study.pdf" },
+          { label: "Code on GitHub", href: "https://github.com/szal31/MyJobPulse" }
+        ]
       },
       {
         title: "Malay Tweet Sentiment with BERT",
@@ -318,6 +333,7 @@ window.SITE = {
     title: "Awards & *wins*",
     nav: "Awards",
     items: [
+      { year: "Dec 2026", title: "First Runner-Up & Most Voted Pitcher", detail: "MDIT 2026 datathon at UiTM Shah Alam, with an RM2,500 prize. I led the team of four that built MyJobPulse and co-presented the final.", image: "assets/images/award-mdit.jpg", imageAlt: "MyJobPulse slide: the 30% target for 2030 against a 34.6% forecast, marked off track" },
       { year: "May 2025", title: "Best Booth & Crowd's Choice", detail: "Lucky 7 math card game at International Math Day, UiTM. Evaluated hands-on by about 500 parents and children, and presented to the Vice Chancellor of UiTM.", image: "assets/images/award-math-day.jpg", imageAlt: "Sanad's team receiving their International Math Day award on stage" },
       { year: "Jan 2025", title: "Anugerah Pasukan Sukan Terbaik 2024", detail: "Best Sports Team award at UiTM Perak's Anugerah Kecemerlangan Pelajar, with the PUBG Mobile esports team.", image: "assets/images/award-anugerah-2024.jpg", imageAlt: "Team receiving a certificate on stage at Anugerah Kecemerlangan Pelajar" },
       { year: "Nov 2023", title: "Anugerah Khas Rektor 2023", detail: "Rector's Special Award (Team Sports), UiTM Perak, for winning the 2023 Perak Menteri Besar Cup and representing Perak at SUKMA 2024.", image: "assets/images/award-rektor-2023.jpg", imageAlt: "Sanad holding a trophy and certificate at Anugerah Kecemerlangan Pelajar 2023" },

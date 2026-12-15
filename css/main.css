@@ -421,7 +421,10 @@ button:hover .has-video::after { transform: translate(-50%, -50%) scale(1.1); ba
 .results { display: grid; gap: 8px; margin: 20px 0; padding: 0; list-style: none; }
 .results li { padding-left: 22px; position: relative; }
 .results li::before { content: "→"; position: absolute; left: 0; color: var(--accent); }
-.dialog-body .btn { margin-top: 28px; }
+.dialog-body .actions { margin-top: 28px; }
+.shot { margin: 28px 0 0; }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+.shot figcaption { margin-top: 8px; color: var(--muted); font-size: .9rem; }
 .link-note { margin: 12px 0 0; color: var(--muted); font-size: .85rem; }
 
 /* Scroll reveal (off for people who prefer reduced motion) */
