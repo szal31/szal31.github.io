@@ -55,9 +55,39 @@ window.SITE = {
     intro: "Machine learning, data engineering and analytics, from my degree and my own projects. Click any one for the details.",
     projects: [
       {
+        title: "MyJobPulse",
+        category: ["Forecasting", "Analytics"],
+        featured: true, // shown as the big card at the top
+        year: "Nov – Dec 2026",
+        role: "Team leader · Datathon First Runner-Up",
+        summary: "Award-winning early warning for Malaysia's youth job quality, forecast to 2030",
+        description: "Malaysia's unemployment rate is 2.9%, yet 35% of workers with a diploma or degree are in jobs below their skill level. MyJobPulse is a live dashboard that forecasts this to 2030, shows which states need help and what kind, and checks whether Parliament is paying attention. I led the team of four, worked on every part from data and models to dashboard and report, and co-presented the final.",
+        results: [
+          "First Runner-Up (RM2,500) and Most Voted Pitcher at the MDIT 2026 datathon",
+          "Underemployment forecast at 34.6% in 2030 (80% range 31.8–37.3%), off track for the government's 30% target",
+          "676 parliamentary sittings turned into data: no detectable link between youth unemployment and how often MPs raise youth jobs",
+          "Workers lose an estimated RM12 billion a year in pay (range RM6–21 billion)",
+          "Tested every forecast on past data and reported openly that a simple forecast beat our models; 98 automated tests on the code"
+        ],
+        tags: ["Python", "SARIMAX", "LightGBM", "SHAP", "Streamlit", "pytest"],
+        color: "#1e40af",
+        image: "assets/images/myjobpulse.jpg",
+        imageAlt: "Youth unemployment forecast to 2030 with an 80% range band",
+        gallery: [   // extra pictures in the popup, each with a caption
+          { image: "assets/images/myjobpulse-off-track.png", caption: "The government's 2030 target tested against our forecast." },
+          { image: "assets/images/myjobpulse-state-risk.png", caption: "State risk: colour compares each state with the country, the ring compares it with its own past." },
+          { image: "assets/images/myjobpulse-parliament.png", caption: "Parliament Watch: how often youth jobs are mentioned, against youth unemployment." }
+        ],
+        link: "https://myjobpulse.streamlit.app/",
+        linkLabel: "Open the dashboard",
+        moreLinks: [
+          { label: "Read the case study (PDF)", href: "assets/docs/myjobpulse-case-study.pdf" },
+          { label: "Code on GitHub", href: "https://github.com/szal31/MyJobPulse" }
+        ]
+      },
+      {
         title: "Malaysia Cost of Living Data Pipeline",
         category: ["Data Engineering", "Analytics"], // used by the filter buttons
-        featured: true, // shown as the big card at the top
         year: "2026",
         role: "Personal project",
         summary: "A pipeline that collects, checks and publishes data every day by itself",
@@ -129,36 +159,6 @@ window.SITE = {
         imageAlt: "Jom Intern! home page with the three steps and the log-in form",
         link: "https://jom-intern.streamlit.app/",
         linkLabel: "Open the app"
-      },
-      {
-        title: "MyJobPulse",
-        category: ["Forecasting", "Analytics"],
-        year: "Nov – Dec 2026",
-        role: "Team leader · MDIT 2026 datathon, First Runner-Up",
-        summary: "Award-winning early warning for Malaysia's youth job quality, forecast to 2030",
-        description: "Malaysia's unemployment rate is 2.9%, yet 35% of workers with a diploma or degree are in jobs below their skill level. MyJobPulse is a live dashboard that forecasts this to 2030, shows which states need help and what kind, and checks whether Parliament is paying attention. I led the team of four, worked on every part from data and models to dashboard and report, and co-presented the final.",
-        results: [
-          "First Runner-Up (RM2,500) and Most Voted Pitcher at the MDIT 2026 datathon",
-          "Underemployment forecast at 34.6% in 2030 (80% range 31.8–37.3%), off track for the government's 30% target",
-          "676 parliamentary sittings turned into data: no detectable link between youth unemployment and how often MPs raise youth jobs",
-          "Workers lose an estimated RM12 billion a year in pay (range RM6–21 billion)",
-          "Tested every forecast on past data and reported openly that a simple forecast beat our models; 98 automated tests on the code"
-        ],
-        tags: ["Python", "SARIMAX", "LightGBM", "SHAP", "Streamlit", "pytest"],
-        color: "#1e40af",
-        image: "assets/images/myjobpulse.jpg",
-        imageAlt: "Youth unemployment forecast to 2030 with an 80% range band",
-        gallery: [   // extra pictures in the popup, each with a caption
-          { image: "assets/images/myjobpulse-off-track.png", caption: "The government's 2030 target tested against our forecast." },
-          { image: "assets/images/myjobpulse-state-risk.png", caption: "State risk: colour compares each state with the country, the ring compares it with its own past." },
-          { image: "assets/images/myjobpulse-parliament.png", caption: "Parliament Watch: how often youth jobs are mentioned, against youth unemployment." }
-        ],
-        link: "https://myjobpulse.streamlit.app/",
-        linkLabel: "Open the dashboard",
-        moreLinks: [
-          { label: "Read the case study (PDF)", href: "assets/docs/myjobpulse-case-study.pdf" },
-          { label: "Code on GitHub", href: "https://github.com/szal31/MyJobPulse" }
-        ]
       },
       {
         title: "Malay Tweet Sentiment with BERT",
