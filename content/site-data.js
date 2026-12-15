@@ -74,6 +74,7 @@ window.SITE = {
         image: "assets/images/myjobpulse.jpg",
         imageAlt: "Youth unemployment forecast to 2030 with an 80% range band",
         gallery: [   // extra pictures in the popup, each with a caption
+          { image: "assets/images/award-mdit-team.jpg", caption: "Our team and advisor at the MDIT 2026 closing ceremony, with the First Runner-Up trophy and cheque." },
           { image: "assets/images/myjobpulse-off-track.png", caption: "The government's 2030 target tested against our forecast." },
           { image: "assets/images/myjobpulse-state-risk.png", caption: "State risk: colour compares each state with the country, the ring compares it with its own past." },
           { image: "assets/images/myjobpulse-parliament.png", caption: "Parliament Watch: how often youth jobs are mentioned, against youth unemployment." }
