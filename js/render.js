@@ -24,7 +24,7 @@
     const yt = ytId(p.youtube);
     const img = p.image || (yt ? `https://i.ytimg.com/vi/${yt}/maxresdefault.jpg` : '');
     return img
-      ? `<span class="${cls}${yt ? ' has-video' : ''}"><img src="${esc(img)}" alt="${esc(p.imageAlt || p.title)}" loading="lazy"></span>`
+      ? `<span class="${cls}${yt ? ' has-video' : ''}"${p.imageBg ? ` style="--img-bg:${esc(p.imageBg)}"` : ''}><img src="${esc(img)}" alt="${esc(p.imageAlt || p.title)}" loading="lazy"></span>`
       : `<span class="${cls} thumb"${p.color ? ` style="--c:${esc(p.color)}"` : ''} aria-hidden="true">${initials(p.title)}</span>`;
   };
   const player = (p) => `<span class="dialog-media video-embed"><iframe src="https://www.youtube-nocookie.com/embed/${ytId(p.youtube)}?rel=0" title="${esc(p.title)} video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></span>`;

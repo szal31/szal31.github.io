@@ -87,6 +87,31 @@ window.SITE = {
         ]
       },
       {
+        title: "Chest CT Finding Detector",
+        category: ["Machine Learning", "Computer Vision"],
+        year: "Dec 2026",
+        role: "Personal project · Built with Claude",
+        summary: "Checks a 3D chest scan for 17 findings, and says when it isn't sure",
+        description: "Open a chest CT scan and it checks for 17 findings, such as fluid around the lung or an enlarged heart, answering found, not found or not sure. A published model from Microsoft (COLIPRI) turns the scan into numbers, and one logistic regression per finding, trained on 24,117 scans, gives the answer. I set the goal, scope and key decisions; Claude, an AI assistant, wrote the code and ran the tests. It's a research demo, not a medical device, and no radiologist has checked its answers.",
+        results: [
+          "Average AUROC of 0.86 on 1,564 scans from 1,304 patients it had never seen, from 0.98 for fluid around the lung to 0.74 for hiatal hernia",
+          "Says \"not sure\" on 29% of answers instead of hiding its doubt",
+          "Split the errors by age, sex, scanner and hospital: it missed 26% of findings in under-40s, or 13% with the age set, at the cost of more \"not sure\" answers",
+          "At another hospital it found fluid in 15 of 16 scans, but also in 33 of 71 not listed as having it; the other 16 findings are untested there",
+          "Left heatmaps off the page because they did worse than guessing where a finding usually sits"
+        ],
+        tags: ["Python", "scikit-learn", "PyTorch", "COLIPRI", "TotalSegmentator", "Streamlit"],
+        color: "#1f2937",
+        image: "assets/images/chest-ct.jpg",
+        imageBg: "#1c1c1c",   // colour around the picture; leave out for white
+        imageAlt: "The app showing a made-up chest scan with fluid outlined in orange, beside answers grouped as found, not sure and not found",
+        gallery: [
+          { image: "assets/images/chest-ct-results.png", caption: "Test results for each finding: how well it ranks scans, and how often it says \"not sure\". The app picture above uses a made-up scan, not a patient's." }
+        ],
+        link: "https://chest-ct-showcase.vercel.app/",
+        linkLabel: "Try the demo (made-up scan)"
+      },
+      {
         title: "Malaysia Cost of Living Data Pipeline",
         category: ["Data Engineering", "Analytics"], // used by the filter buttons
         year: "2026",
@@ -320,12 +345,12 @@ window.SITE = {
     photo: "assets/images/portrait.jpg",
     paragraphs: [
       "I'm a Mathematics student at UiTM Shah Alam, specialising in Big Data Analytics, and I want to use machine learning to solve real business problems.",
-      "My work so far covers data pipelines, RAG, sentiment analysis, computer vision, forecasting and customer segmentation. I like the whole journey: collecting and cleaning messy data, testing models properly with cross-validation, and explaining the result in plain language.",
+      "My work so far covers data pipelines, RAG, sentiment analysis, computer vision, medical imaging, forecasting and customer segmentation. I like the whole journey: collecting and cleaning messy data, testing models properly with cross-validation, and explaining the result in plain language.",
       "Outside the classroom I tutored Mathematics and Additional Mathematics, led sports events for a college of 1,000 students, and captain a PUBG Mobile esports team that has represented Perak and UiTM nationally. I speak English, Malay and Indonesian, and I'm learning French."
     ],
     stats: [
       { value: "First", label: "Class student" },
-      { value: "15", label: "Data & ML projects" },
+      { value: "16", label: "Data & ML projects" },
       { value: "11/12", label: "Tutoring students improved" }
     ]
   },
