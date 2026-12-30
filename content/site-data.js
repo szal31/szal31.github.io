@@ -109,7 +109,10 @@ window.SITE = {
           { image: "assets/images/chest-ct-results.png", caption: "Test results for each finding: how well it ranks scans, and how often it says \"not sure\". The app picture above uses a made-up scan, not a patient's." }
         ],
         link: "https://chest-ct-showcase.vercel.app/",
-        linkLabel: "Try the demo (made-up scan)"
+        linkLabel: "Try the demo",
+        moreLinks: [
+          { label: "Read the report (PDF)", href: "assets/docs/chest-ct-report.pdf" }
+        ]
       },
       {
         title: "Malaysia Cost of Living Data Pipeline",
